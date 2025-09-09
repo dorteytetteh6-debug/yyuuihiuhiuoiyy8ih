@@ -1,0 +1,35 @@
+<html>
+<head>
+<style>
+h1 {
+  color: darkblue;
+  text-align: center;
+  text-transform: uppercase;
+  text-shadow: 2px 2px 5px gray;
+}
+
+p {
+  font-family: Arial, sans-serif;
+  font-size: 18px;
+  font-style: italic;
+  font-weight: bold;
+  line-height: 1.6;
+  letter-spacing: 1px;
+  word-spacing: 3px;
+  color: darkgreen;
+}
+
+.highlight {
+  color: crimson;
+  text-decoration: underline;
+}
+</style>
+</head>
+<body>
+
+<h1>Welcome to Sam's Website</h1>
+<p>This is an example of <span class="highlight">text styling</span> using CSS.</p>
+<p>With CSS you can change <span class="highlight">colors</span>, apply <span class="highlight">effects</span>, and make your content look more <span class="highlight">interactive</span>.</p>
+
+</body>
+</html>
